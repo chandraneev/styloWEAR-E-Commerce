@@ -7,6 +7,7 @@ import { Link, useNavigate } from "react-router-dom";
 import { FaRupeeSign } from "react-icons/fa";
 
 function Cart(){
+const navigate =useNavigate();
 let {carts} = useContext(Ecommercestore);
 
 const cartquantity = carts.length;
@@ -36,7 +37,7 @@ const finaltotal=subtotal+shippingfee+platformfee-discount;
             <li className="list-group-item" id="div3"><div className="pricediv1">Platform Fee</div><div className="pricediv2">+ {platformfee}/-</div></li>
             <li className="list-group-item" id="div4"><div className="pricediv1">Discount</div><div className="pricediv2">- {discount}/-</div></li>
             <li className="list-group-item" id="div5"><div className="pricediv1">Total Price</div><div className="pricediv2"><FaRupeeSign/> {finaltotal}/-</div></li>
-            <li className="list-group-item" id="buydiv"><Link className="nav-link" to="/payment">Place Order</Link></li>
+            <li className="list-group-item" id="buydiv" onClick={()=>navigate("/payment")}>Place Order</li>
           </ul>
         </div>
       </div>

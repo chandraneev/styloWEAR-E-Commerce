@@ -24,7 +24,7 @@ function Navbar(){
         </div>
         <div className="navitem">
           <Link className="nav-link" to="/about"><FaCircleInfo className='icon'/>About</Link>
-          <Link className="nav-link" to="/contact"><FaPhoneAlt className='icon'/>Contact</Link>
+          {isloggedin === true && (<Link className="nav-link" to="/contact"><FaPhoneAlt className='icon'/>Contact</Link>)}
           <Link className="nav-link" to="/e-commerce"><FaHome className='icon'/>Home</Link>
           {isloggedin ? (<><div className='count'><Link className="nav-link" to="/cart"><FaShoppingCart className='icon'/>Cart</Link><div className='countdiv'>{cartquantity}</div></div>
           <Link className="nav-link" to="/account"><MdAccountCircle className='icon'/>Account</Link></>) : 

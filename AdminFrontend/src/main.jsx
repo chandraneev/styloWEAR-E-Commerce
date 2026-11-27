@@ -14,6 +14,9 @@ import Editform from './pages/Editform';
 import Search from './pages/Search';
 import App from './App';
 import 'bootstrap/dist/css/bootstrap.min.css';
+import Forgotpass from './pages/Forgotpass';
+import Resetpass from './pages/Resetpass';
+
 
 const router = createBrowserRouter([
   {
@@ -64,6 +67,14 @@ const router = createBrowserRouter([
     path:"/edit-admin-info",
     element:<Editform/>,
   },
+  {
+      path:"/forgot-password",
+      element:<Forgotpass/>,
+    },
+    {
+      path:"/reset-password",
+      element:<Resetpass/>,
+    },
 ])
 
 createRoot(document.getElementById('root')).render(

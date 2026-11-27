@@ -43,7 +43,10 @@ function Registration(){
 
 
 
-    return<div className="regiscon">
+    return<>
+    <div className="brandnamereg">
+      <div><h4><i>styloWEAR</i></h4></div>
+    <div className="regiscon">
     <form className="row g-3" onSubmit={handlesubreg}>
   <div className="col-md-6">
     <label className="form-label">First Name</label>
@@ -63,7 +66,7 @@ function Registration(){
   </div>
   <div className="col-10">
     <label className="form-label">Password</label>
-    <input type="password" className="form-control" id="inputAddress2" placeholder="Enter Password" ref={passwordRef} required/>
+    <input type="password" className="form-control" id="inputAddress2" placeholder="Enter Password ( Minimum 8 Charecters * )" ref={passwordRef} required/>
   </div>
   <div className="col-10">
     <label className="form-label">Address</label>
@@ -88,9 +91,11 @@ function Registration(){
   <div className="col-12">
     <button type="submit" className="button"><FaRegIdCard className='icon'/>Register</button>
   </div>
-   <p>Already have a account?{" "}<Link to="/login">Login</Link></p>
+   <p>Already have a account?{" "}<Link to="/login" className="decor">Login</Link></p>
 </form>
     </div>
+    </div>
+    </>
 }
 
 export default Registration;

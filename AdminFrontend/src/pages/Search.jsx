@@ -20,6 +20,9 @@ function Search(){
 
     return<>
     <div className="navcon1">
+      <div className="navname">
+        <h6 className="navbar-brand"><i>styloWEAR</i></h6>
+        </div>
         <form className="navsearch2" onSubmit={handlesearch}>
           <input className="search" type="search" placeholder="Search Here" ref={searchRef}/>
           <button className="button" type="submit"><FaSearchPlus />Search</button>

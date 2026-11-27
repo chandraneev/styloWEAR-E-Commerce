@@ -15,12 +15,39 @@ html,body{
 }
 .logincon{
     width: 50%;
-    margin-left: 25%;
-    margin-top: 15%;
+    margin-left: 15%;
     color: orangered;
     background-color: rgb(20, 20, 20);
     border-radius: 10px;
     padding: 20px;
+}
+.forgotpass{
+    width: 50%;
+    margin-left: 35%;
+    margin-top: 1%;
+    display: flex;
+    justify-content: end;
+}
+.decor{
+    text-decoration: none;
+}
+.brandname{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: orangered;
+    margin-top: 15%;
+}
+.brandnamereg{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: orangered;
+    margin-top: 1%;
+}
+.sendbtn{
+    display: flex;
+    margin-bottom: 3%;
 }
 .navcon1{
     width: 100%;
@@ -89,6 +116,19 @@ html,body{
     border-radius: 5px;
     padding: 3px;
 }
+.button4{
+    color: black;
+    font-weight: 700;
+    font-size: 13px;
+    background-color: orangered;
+    border: 2px solid orangered;
+    border-radius: 5px;
+    padding: 2px;
+}
+.button4:hover{
+    transform: scale(1.1);
+    font-weight: bold;
+}
 .searchbutton{
     color: black;
     font-weight: 600;
@@ -151,7 +191,8 @@ html,body{
     padding: 5px;
 }
 .smallpics{
-    width: 33.60%;
+    width: 33.58%;
+    height: 100%;
     display: flex;
     background-color: black;
     border: 1px solid orangered;
@@ -168,6 +209,16 @@ html,body{
     gap: 10px;
 }
 #innerdivleft{
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    justify-content:start;
+    align-items: center;
+    gap: 20px;
+    margin-top: 2%;
+    margin-bottom: 2%;
+}
+#innerdivleftinfo{
     width: 38%;
     display: flex;
     flex-direction: column;
@@ -196,6 +247,7 @@ html,body{
     border-radius:5px;
     gap: 5px;
     margin-top: 2%;
+    margin-bottom: 2%;
 }
 #cards{
     height: 100%;
@@ -225,12 +277,14 @@ html,body{
 }
 #upperdivpics{
     width: 100%;
+    height: 25%;
     background-color: black;
     border-radius: 5px;
     border: 2px solid orangered;
 }
 #lowerdiv{
     width: 100%;
+    height: 72%;
     border: 2px solid orangered;
 }
 #lowerdiv1,#lowerdiv2,#lowerdiv3,#lowerdiv4,#lowerdiv5,#lowerdiv6{

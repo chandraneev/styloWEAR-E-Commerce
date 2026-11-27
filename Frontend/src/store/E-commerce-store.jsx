@@ -280,7 +280,7 @@ export function Ecommerceprovider({children}){
       }
     }
     
-    useEffect(()=>{
+     useEffect(()=>{
      const Checkauth = async()=>{
         const response=await
       fetch(`${API_URL}/check-auth`, {credentials: "include"});
@@ -295,6 +295,7 @@ export function Ecommerceprovider({children}){
       }
     Checkauth();
   },[]); 
+
 
     async function Registeruser(formdata) {
         const res = await fetch(`${API_URL}/registration`,

@@ -29,7 +29,7 @@ app.use(
         resave:false,
         saveUninitialized:false,
         store: MongoStore.create({mongoUrl: process.env.DB_PATH,}),
-        cookie:{ httpOnly: true, secure: true, sameSite: "none", maxAge: 24 * 60 * 60 * 1000,},
+        cookie:{httpOnly: true, secure: true, sameSite: "none", maxAge: 24 * 60 * 60 * 1000,},
     })
 );
 
@@ -44,3 +44,7 @@ app.listen(PORT,()=>{
 });
 }).catch((err)=>{console.log(err);
 });
+
+/*
+
+ */

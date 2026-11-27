@@ -1,4 +1,4 @@
-import { useNavigate } from "react-router-dom";
+import { useNavigate, Link } from "react-router-dom";
 import { useRef, useContext } from "react";
 import { Ecommercestore } from "../store/E-commerce-store.jsx";
 import { MdLogin } from "react-icons/md";
@@ -25,7 +25,10 @@ function Login(){
     }
 
 
-    return<div className="logincon">
+    return<>
+    <div className="brandname">
+      <div><h4 ><i>styloWEAR</i></h4></div>
+    <div className="logincon">
     <form onSubmit={handlesublog}>
   <div className="row mb-3">
     <label className="col-sm-2 col-form-label">Email</label>
@@ -42,6 +45,11 @@ function Login(){
   <button type="submit" className="button"><MdLogin className='icon'/>Login</button>
 </form>
     </div>
+    </div>
+    <div className="forgotpass">
+          <Link to="/forgot-password" className="decor">Forgot Password</Link>
+        </div>
+        </>
 }
 
 export default Login;

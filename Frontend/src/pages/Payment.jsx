@@ -70,9 +70,9 @@ function Payment(){
             <div class="card" id="carddetails1">
               <img src={cart.product?.images[0]?.url} class="img-fluid rounded-start" alt="..." />
               <div class="card-body">
-              <h5 class="card-title">{cart.product?.brandname} {cart.product?.productname}</h5>
+              <h5 class="card-title">{cart.product?.brandname} {cart.product?.productname} (<b><i>{cart.size}</i></b>)</h5>
               <br/>
-              <div className='button2'><pre class="card-text fs-6">{cart.product?.category}    <b><i>{cart.size}</i></b></pre>
+              <div className='button2'><pre class="card-text fs-6">{cart.product?.category}</pre>
               <pre class="card-text fs-6"><FaRupeeSign/> {cart.product?.price}/-</pre></div>
               </div>
             </div>
